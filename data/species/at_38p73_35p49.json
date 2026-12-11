@@ -1,0 +1,15 @@
+{
+ "key": "at_38p73_35p49",
+ "fetched": "2026-12-11",
+ "lat": 38.73,
+ "lon": 35.49,
+ "radius_km": 250,
+ "years": "2000-2026",
+ "source": "GBIF occurrence search, occurrenceStatus=PRESENT, hasCoordinate",
+ "counts": {
+  "culex_pipiens": 17,
+  "culex_quinquefasciatus": 10,
+  "aedes_aegypti": 0,
+  "aedes_albopictus": 0
+ }
+}

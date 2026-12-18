@@ -1,6 +1,6 @@
 {
  "key": "at_31p41_121p49",
- "fetched": "2026-11-17",
+ "fetched": "2026-12-18",
  "lat": 31.41,
  "lon": 121.49,
  "radius_km": 250,
@@ -10,6 +10,6 @@
   "culex_pipiens": 5,
   "culex_quinquefasciatus": 0,
   "aedes_aegypti": 0,
-  "aedes_albopictus": 70
+  "aedes_albopictus": 72
  }
 }

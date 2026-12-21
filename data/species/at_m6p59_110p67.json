@@ -1,0 +1,15 @@
+{
+ "key": "at_m6p59_110p67",
+ "fetched": "2026-12-21",
+ "lat": -6.59,
+ "lon": 110.67,
+ "radius_km": 250,
+ "years": "2000-2026",
+ "source": "GBIF occurrence search, occurrenceStatus=PRESENT, hasCoordinate",
+ "counts": {
+  "culex_pipiens": 0,
+  "culex_quinquefasciatus": 1,
+  "aedes_aegypti": 176,
+  "aedes_albopictus": 54
+ }
+}

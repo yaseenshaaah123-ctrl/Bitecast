@@ -1,6 +1,6 @@
 {
  "key": "at_19p05_m98p21",
- "fetched": "2026-11-27",
+ "fetched": "2026-12-28",
  "lat": 19.05,
  "lon": -98.21,
  "radius_km": 250,
@@ -9,7 +9,7 @@
  "counts": {
   "culex_pipiens": 0,
   "culex_quinquefasciatus": 2831,
-  "aedes_aegypti": 1990,
+  "aedes_aegypti": 1991,
   "aedes_albopictus": 328
  }
 }

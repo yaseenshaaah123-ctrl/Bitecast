@@ -1,10 +1,10 @@
 {
  "key": "at_14p08_m87p21",
- "fetched": "2026-12-01",
+ "fetched": "2027-01-01",
  "lat": 14.08,
  "lon": -87.21,
  "radius_km": 250,
- "years": "2000-2026",
+ "years": "2000-2027",
  "source": "GBIF occurrence search, occurrenceStatus=PRESENT, hasCoordinate",
  "counts": {
   "culex_pipiens": 0,

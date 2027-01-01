@@ -1,10 +1,10 @@
 {
  "key": "at_21p43_39p83",
- "fetched": "2026-12-01",
+ "fetched": "2027-01-01",
  "lat": 21.43,
  "lon": 39.83,
  "radius_km": 250,
- "years": "2000-2026",
+ "years": "2000-2027",
  "source": "GBIF occurrence search, occurrenceStatus=PRESENT, hasCoordinate",
  "counts": {
   "culex_pipiens": 0,
